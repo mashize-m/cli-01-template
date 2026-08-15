@@ -1,0 +1,42 @@
+[
+  {
+    "name": "elsearch",
+    "description": "搜索查询组件"
+  },
+  {
+    "name": "eltable",
+    "description": "table表格组件"
+  },
+  {
+    "name": "elpagination",
+    "description": "分页组件"
+  },
+  {
+    "name": "eltable-advanced",
+    "description": "高级table表格组件"
+  },
+  {
+    "name": "eltree",
+    "description": "tree树结构组件，常规和懒加载2个"
+  },
+  {
+    "name": "elform",
+    "description": "form表单组件"
+  },
+  {
+    "name": "elDialog",
+    "description": "dialog弹窗组件"
+  },
+  {
+    "name": "elcard",
+    "description": "card卡片组件"
+  },
+  {
+    "name": "elscrollbar",
+    "description": "elscrollbar样式（非组件）"
+  },
+  {
+    "name": "empty",
+    "description": "空数据组件"
+  }
+]

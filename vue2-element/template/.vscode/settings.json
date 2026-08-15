@@ -1,0 +1,41 @@
+{
+  "typescript.suggest.paths": false,
+  "javascript.suggest.paths": false,
+  "htmltagwrap.tag": "div",
+  // 控制资源管理器是否应以紧凑形式呈现文件夹。
+  "explorer.compactFolders": false,
+  // 路径映射
+  "path-intellisense.mappings": {
+    "@": "${workspaceRoot}/src"
+  },
+  // 启用或禁用在 VS Code 中重命名或移动文件时自动更新导入路径的功能。always: 始终自动更新路径。
+  "javascript.updateImportsOnFileMove.enabled": "always",
+  // 控制折行的方式。on: 将在视区宽度处换行。
+  "editor.wordWrap": "on",
+  // 值设置为true时，每次保存的时候自动格式化；值设置为false时，代码格式化请按shift+alt+F
+  "editor.formatOnSave": true,
+  // 定义一个默认格式化程序
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  // #每次保存的时候将代码按eslint格式进行修复
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit"
+  },
+  // 模块导出和自动导入
+  "vetur.completion.autoImport": false,
+  // // #让vue中的js按编辑器自带的ts格式进行格式化
+  "vetur.format.defaultFormatter.js": "vscode-typescript",
+  // // 添加 ESLint验证 的语言组
+  "eslint.validate": ["javascript", "javascriptreact", "vue", "html"],
+  // // #让函数(名)和后面的括号之间加个空格
+  "javascript.format.insertSpaceBeforeFunctionParenthesis": true,
+  // 启用/禁用 JavaScript 验证。
+  "javascript.validate.enable": false,
+  // 针对某种语言，配置替代编辑器设置。
+  "[javascript]": {
+    "editor.defaultFormatter": "vscode.typescript-language-features"
+    // "editor.defaultFormatter": "esbenp.prettier-vscode" // 王铭军配置：函数（）后空格冲突报错
+  },
+  "[vue]": {
+    "editor.defaultFormatter": "octref.vetur"
+  }
+}

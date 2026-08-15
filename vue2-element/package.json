@@ -1,0 +1,10 @@
+{
+  "name": "@msz-template/module-vue2-simple",
+  "version": "1.0.12",
+  "description": "msz-cli vue2 template",
+  "author": "msz",
+  "license": "ISC",
+  "publishConfig": {
+    "access": "public"
+  }
+}
